@@ -172,7 +172,7 @@ In cazul aparitiei unor defectiuni la elementele prezentate mai sus,  se va proc
 
 ### Arhitectura sistemului
 
-![Ahitecturea sistemului](https://github.com/softsboon/heartbeat_sensor/blob/master/pictures/arhitectura_heartbeat_sensor_small.png)
+![Ahitecturea sistemului](https://github.com/softsboon/heartbeat_sensor/blob/master/docs/img/arhitectura_heartbeat_sensor_small.png)
 
 ### Specificații ale cerințelor de sistem
 #### Cazuri de utilizare
