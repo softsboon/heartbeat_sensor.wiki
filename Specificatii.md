@@ -158,6 +158,10 @@ Consecinte:
 Solutii:
 -se utilizeaza un alt senzor de puls
 
+### Arhitectura sistemului
+
+![Ahitecturea sistemului](https://github.com/softsboon/heartbeat_sensor/blob/master/pictures/arhitectura_heartbeat_sensor_small.png)
+
 ### Specificații ale cerințelor de sistem
 #### Cazuri de utilizare
 #### Diagrame de secvența
