@@ -14,7 +14,6 @@ Echipa de dezvoltare:
 2. **Maniu** Ionuț-Cătălin
 
 # Memoriu tehnic
-**SISTEM PURTABIL DE SUPRAVEGHERE A STARII DE SANATATE**
 
 ## Denumire proiect
 
@@ -63,8 +62,21 @@ Aplicatia mobila primeste informatiile de la modulul inteligent prin intermediul
 Sistemul monitorizeaza prin masurari de la senzori evolutia pacientilor.
 
 ## Glosar de termeni
+
 ## Definirea cerințelor utilizator
+
 ### Cerințe funcționale
+
+1. **Colectarea, stocarea si distribuirea de informaţii**: informatiile referitoare la pacienţi sunt colectate si stocate intr-o baza de date. Prin intermediul unui API, acestea pot fi accesate de diferiti utilizatori. Colectarea informaţiilor se realizeaza cu ajutorul interfetei grafice, datele introduse fiind mai apoi trimise cu ajutorul API-ului si stocate in baza de date. Distribuirea implica o comunicare intre baza de date si utilizator, prin intermediul unui API. La rularea aplicatiei, API-ul va pune la dispoziția utilizatorului informatiile stocate in baza de date, oferind posibilitatea de modificare sau adaugare a unor noi date de catre utilizator, astfel fiind stabilita o comunicare bidirectionala. Baza de date va contine si informaţiile preluate de la modulul inteligent, astfel asigurandu-se centralizarea tuturor informatiilor. 
+
+2. **Realizarea scenarilor de alarma**: doctorul va avea posibilitatea sa defineasca alarme/avertizari pentru cazul in care valorile senzorilor vor depasi limite fixate de acesta; daca sunt inregistrate informatii necesare care determina incadrarea intr-un anumit model de avertizare stabilit de doctor sunt automat declansate alarme/avertizari.
+
+3. **Vizualizarea istoricului si graficelor de evolutie**: doctorul va avea posibilitatea de a vizualiza istorice precum si grafice de evolutie ale pacientului pe baza informatiilor stocate in baza de date. Aceste informatii sunt oferite prin intermediul interfetei. Statisticile se realizeaza pe baza datelor preluate de la modulul inteligent. 
+
+4. **Posibilitatea de a crea recomandari**: doctorul va putea crea recomandari în privinta deciziilor care trebuie luate pentru a nu periclita  starea de sanatate a pacientului sau pentru a o aduce la un nivel acceptabil. Aceste recomandari vor conţine: tipul( ex.: bicileta, alergat, plimbare, alte tipuri de activitati fizice, etc.), durata zilnica (in minute) precum si alte indicatii. Ele sunt create pe baza datelor obtinute de la modulul inteligent.
+
+5. **Securizarea informatiei**: doctorii pot sa acceseze informatiile referitoare doar la pacientii lor. Acestia obtin informatiile  pe baza autentificarii cu ajutorul unui email si a unei parole.  De asemenea utilizatorii pacient nu pot vizualiza decat propria fisa.
+
 ### Cerințe nefuncționale
 #### Analiza de risc
 ### Specificații ale cerințelor de sistem
