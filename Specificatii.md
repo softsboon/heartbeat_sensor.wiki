@@ -78,6 +78,7 @@ Sistemul monitorizeaza prin masurari de la senzori evolutia pacientilor.
 5. **Securizarea informatiei**: doctorii pot sa acceseze informatiile referitoare doar la pacientii lor. Acestia obtin informatiile  pe baza autentificarii cu ajutorul unui email si a unei parole.  De asemenea utilizatorii pacient nu pot vizualiza decat propria fisa.
 
 ### Cerințe nefuncționale
+
 #### Analiza de risc
 
 Elemente hardware si de interfatare care se pot defecta în urma exploatarii lor :
@@ -90,73 +91,84 @@ Elemente hardware si de interfatare care se pot defecta în urma exploatarii lor
 
 In cazul aparitiei unor defectiuni la elementele prezentate mai sus,  se va proceda astfel:
 
-1. Defectarea monitorului
-* Cauze :
+##### 1. Defectarea monitorului
+**Cauze**:
 - tehnice
 - mecanice: loviri accidentale
 - deteriorarea butoanelor, a cablurilor
 
-Consecinte :
+**Consecinte**:
 - nu se mai poate realiza interfatarea utilizatorului cu calculatorul
 
-Solutii :
+**Solutii**:
 - se apeleaza la un specialist pentru a remedia problema
 - in anumite cazuri se inlocuieste echipamentul defect
 - pana la remedierea defectiunii se utilizeaza un alt calculator care are acces la retea
 
-2. Defectarea perifericelor de intrare : tastatura, mouse
+##### 2. Defectarea perifericelor de intrare : tastatura, mouse
 
-Cauze:
+**Cauze**:
 - tehnice
 - mecanice : loviri accidentale, varsarea unor lichide pe echipamente
 - deteriorarea butoanelor sau a cablurilor de legatura
 
-Consecinte:
+**Consecinte**:
 - calculatorul nu mai poate fi utilizat/comandat de catre utilizator
 
-Solutii:
+**Solutii**:
 - in majoritatea cazurilor se inlocuiesc perifericele compromise
 - se inlocuiesc cablurile sau butoanele deteriorate.
 
-3. Defectarea componentelor hardware : hard-disk, placa de baza, procesor
+##### 3. Defectarea componentelor hardware : hard-disk, placa de baza, procesor
 
-Cauze:
+**Cauze**:
 - tehnice, supratensiune
 - mecanice : loviri accidentale, interacțiunea accidentala cu lichide
 
-Consecinte:
+**Consecinte**:
 - nu se mai pot citi sau utiliza datele de pe hard-disk
 - unitatea centrala nu mai funcționeaza
 
-Solutii:
+**Solutii**:
 - se recomanda salvarea periodica a datelor de pe hard disk pe alte echipamente de  stocare a datelor
 - inlocuirea componentelor defecte
 
-4. Defectarea Smartphone-ului
+##### 4. Defectarea Smartphone-ului
 
-Cauze:
+**Cauze**:
 - hardware
 
-Consecinte :  - se opreste transmisia de date
-Solutii :  - in cazul unor defectiuni hardware se inlocuiesc echipamentele defecte
+**Consecinte**:
+- se opreste transmisia de date
+
+**Solutii**:
+- in cazul unor defectiuni hardware se inlocuiesc echipamentele defecte
 - se utilizeaza un alt smatphone
-    5. Defectarea Placii Arduino:
-Cauze :    - tehnice
-                -  mecanice : loviri accidentale, varsarea unor lichide pe echipamente
-   Consecinte :  - se opreste transmisia de date
-Solutii :  - în cazul unor defectiuni  se inlocuiesc echipamentele defecte
+
+##### 5. Defectarea Placii Arduino:
+
+**Cauze**:
+- tehnice
+- mecanice : loviri accidentale, varsarea unor lichide pe echipamente
+
+**Consecinte**:
+- se opreste transmisia de date
+
+**Solutii**:
+- în cazul unor defectiuni  se inlocuiesc echipamentele defecte
 - se utilizeaza o alta placa
 
-    6. Defectarea Senzorului de puls:
-Cauze:
+##### 6. Defectarea Senzorului de puls:
+
+**Cauze**:
 - tehnice
 - mecanice: loviri accidentale, varsarea unor lichide pe echipamente
 
-Consecinte:
+**Consecinte**:
 - se opreste transmisia de date
 
-Solutii:
--se utilizeaza un alt senzor de puls
+**Solutii**:
+- se utilizeaza un alt senzor de puls
 
 ### Arhitectura sistemului
 
