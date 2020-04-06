@@ -1,17 +1,17 @@
 # **Specificații proiect "Heartbeat Sensor"**
 
-Colectivul de elaborare:
+**Colectivul de elaborare:**
 
-Programator șef: Rădulescu Marian
+Programator șef: **Rădulescu** Marian
 
-Programator adjunct: Stăgărescu Cosmin-Ionuț
+Programator adjunct: **Stăgărescu** Cosmin-Ionuț
 
-Secretar: Tapai George
+Secretar: **Tapai George**
 
 Echipa de dezvoltare:
 
-1. Szilagyi Janos-Mark
-2. Maniu Ionuț-Cătălin
+1. **Szilagyi** Janos-Mark
+2. **Maniu** Ionuț-Cătălin
 
 # Memoriu tehnic
 ## Denumire proiect
