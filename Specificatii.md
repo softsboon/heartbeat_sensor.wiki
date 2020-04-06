@@ -4,14 +4,14 @@ Colectivul de elaborare:
 
 Programator șef: Rădulescu Marian
 
-Programator adjunct: Cosmin-Ionuț Stăgărescu
+Programator adjunct: Stăgărescu Cosmin-Ionuț
 
-Secretar: George Tapai
+Secretar: Tapai George
 
 Echipa de dezvoltare:
 
-1. Janos-Mark Szilagyi
-2. Ionuț-Cătălin Maniu
+1. Szilagyi Janos-Mark
+2. Maniu Ionuț-Cătălin
 
 # Memoriu tehnic
 ## Denumire proiect
