@@ -169,8 +169,36 @@ Solutii:
 #### Interfețe cu alte sisteme
 ### Evoluția sistemului
 #### Analiza swot
+
+Puncte tari:
+- personal bine pregatit
+- tehnologie de ultima generatie
+
+Puncte slabe:
+- profit scazut
+
+Oportunitati:
+- evolutia tehnologiei
+
+Amenintari:
+- concurenta
+- somaj din cauza COVID-19 :DDD
+
 ### Planificarea lucrărilor
+
+Modelul de ciclu de viata ales este modelul in cascada (Waterfall). Alegerea a fost facuta bazata pe faptul ca proiectul nostru este de o complexitate redusa, iar cerintele sunt clare si nu vor fi supuse niciunor schimbari din partea clientului pe parcursul proiectarii.
+
+Din princina faptului ca modelul este clar structura, putem realiza estimari de cost mai exacte.
+
 #### Diagrama gantt
+
+TBD
+
+1. Organizare. Planificare. Intelegerea temei – durata: 3 zile; start: 23 Martie; finish: 25 Martie
+2. Intocmire specificatiilor – durata: 5 zile; start: 7 Aprilie; finish: 13 Aprilie
+3. Proiectare – durata: 10 zile; start: 14 Aprilie; finish: 27 Aprilie
+4. Testare – durata: 9 zile; start: 28 Aprilie; finish: 8 Mai
+
 ## Anexe
 ### Interfața cu utilizatorul
 ### Structuri de baze de date si fișiere
