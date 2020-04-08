@@ -66,6 +66,25 @@ Sistemul monitorizeaza prin masurari de la senzori evolutia pacientilor.
 ## Definirea cerințelor utilizator
 
 ### Cerințe funcționale
+#### Actori
+
+Actorii sunt reprezentati de catre utilizatorii sistemului si rolurile lor sunt descrise in continuare:
+* Administrator
+    * configureaza aplicatia folosind interfata web
+    * adauga/sterge/activeaza/dezactiveaza conturile pentru utilizatori de tip Medic
+    * adauga/sterge/activeaza/dezactiveaza conturi de tip Pacient
+* Medic
+    * adauga/sterge/activeaza/dezactiveaza conturi de tip Pacient
+    * adauga/sterge/completeaza fisa pacientului
+    * vizualizeaza datele primite de la sistemul de monitorizare
+    * seteaza alarme pentru datele monitorizate
+    * trimite recomandari pacientilor
+* Pacient
+    * activeaza contul in aplicatia web cu datele primite de la Medic
+    * inregistreaza un dispozitiv mobil care va fi folosit pentru transmiterea datelor primite de la modulul de monitorizare
+    * vizualizeaza fisa proprie
+    * vizualizeaza recomandarile facute de medic
+    * vizualizeaza alarmele
 
 1. **Colectarea, stocarea si distribuirea de informaţii**: informatiile referitoare la pacienţi sunt colectate si stocate intr-o baza de date. Prin intermediul unui API, acestea pot fi accesate de diferiti utilizatori. Colectarea informaţiilor se realizeaza cu ajutorul interfetei grafice, datele introduse fiind mai apoi trimise cu ajutorul API-ului si stocate in baza de date. Distribuirea implica o comunicare intre baza de date si utilizator, prin intermediul unui API. La rularea aplicatiei, API-ul va pune la dispoziția utilizatorului informatiile stocate in baza de date, oferind posibilitatea de modificare sau adaugare a unor noi date de catre utilizator, astfel fiind stabilita o comunicare bidirectionala. Baza de date va contine si informaţiile preluate de la modulul inteligent, astfel asigurandu-se centralizarea tuturor informatiilor. 
 
