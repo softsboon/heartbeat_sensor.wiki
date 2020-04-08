@@ -66,9 +66,13 @@ Sistemul monitorizeaza prin masurari de la senzori evolutia pacientilor.
 ## Definirea cerințelor utilizator
 
 ### Cerințe funcționale
+
 #### Actori
 
-Actorii sunt reprezentati de catre utilizatorii sistemului si rolurile lor sunt descrise in continuare:
+Un actor, specifica un rol jucat de o entitate externa care interationeaza cu subiectul (de exemplu prin schimbul de semnale si date), un utilizator uman al sistemului, un alt sistem sau hardware care utilizeaza servicii ale subiectului.
+
+Termenul "rol" este utilizat ca informal ca un tip, grup sau o proprietate particulara a utilizatorilor care necestia servicii specifice de la subiectul modelat, cu cazuri de utilizare asociate. Cand o entitate externa interactioneaza cu subiectul, joaca rolul unui actor specific. Acea entitate unica poate juca mai multe roluri diferite si un rol specific poate fi jucat de una sau mai multe instante diferite.
+
 * Administrator
     * configureaza aplicatia folosind interfata web
     * adauga/sterge/activeaza/dezactiveaza conturile pentru utilizatori de tip Medic
@@ -85,6 +89,14 @@ Actorii sunt reprezentati de catre utilizatorii sistemului si rolurile lor sunt 
     * vizualizeaza fisa proprie
     * vizualizeaza recomandarile facute de medic
     * vizualizeaza alarmele
+
+* Server cloud
+    * trimite recomandari si alarme catre aplicatia pentru smartphone
+* Aplicatia pentru smartphone
+    * trimite datele primite de la modulul inteligent catre server
+* Modulul inteligent
+    * trimie datele colectate catre aplicatia de smatphone
+
 
 1. **Colectarea, stocarea si distribuirea de informaţii**: informatiile referitoare la pacienţi sunt colectate si stocate intr-o baza de date. Prin intermediul unui API, acestea pot fi accesate de diferiti utilizatori. Colectarea informaţiilor se realizeaza cu ajutorul interfetei grafice, datele introduse fiind mai apoi trimise cu ajutorul API-ului si stocate in baza de date. Distribuirea implica o comunicare intre baza de date si utilizator, prin intermediul unui API. La rularea aplicatiei, API-ul va pune la dispoziția utilizatorului informatiile stocate in baza de date, oferind posibilitatea de modificare sau adaugare a unor noi date de catre utilizator, astfel fiind stabilita o comunicare bidirectionala. Baza de date va contine si informaţiile preluate de la modulul inteligent, astfel asigurandu-se centralizarea tuturor informatiilor. 
 
