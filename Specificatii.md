@@ -207,6 +207,72 @@ In cazul aparitiei unor defectiuni la elementele prezentate mai sus,  se va proc
 
 ### Specificații ale cerințelor de sistem
 #### Cazuri de utilizare
+
+* Administrator
+    * configureaza aplicatia folosind interfata web
+    * adauga/sterge/activeaza/dezactiveaza conturile pentru utilizatori de tip Medic
+    * adauga/sterge/activeaza/dezactiveaza conturi de tip Pacient
+* Medic
+    * adauga/sterge/activeaza/dezactiveaza conturi de tip Pacient
+    * adauga/sterge/completeaza fisa pacientului
+    * vizualizeaza datele primite de la sistemul de monitorizare
+    * seteaza alarme pentru datele monitorizate
+    * trimite recomandari pacientilor
+* Pacient
+    * activeaza contul in aplicatia web cu datele primite de la Medic
+    * inregistreaza un dispozitiv mobil care va fi folosit pentru transmiterea datelor primite de la modulul de monitorizare
+    * vizualizeaza fisa proprie
+    * vizualizeaza recomandarile facute de medic
+    * vizualizeaza alarmele
+
+* Server cloud
+    * trimite recomandari si alarme catre aplicatia pentru smartphone
+* Aplicatia pentru smartphone
+    * trimite datele primite de la modulul inteligent catre server
+* Modulul inteligent
+    * trimie datele colectate catre aplicatia de smatphone
+
+
+### Diagrama de Cazuri de Utilizare (Use Case Diagram)
+
+Scopul acestei diagrame este de a arata module de interactiune cu sistemul si de a evidentia functionalitatile de baza ale sistemului. 
+
+In tabelul de mai jos sunt prezentate elementele care sunt prezente in diagrama, precum si in descrierea cazurilor de utilizare.
+
+ Element | Descriere
+ ---|---
+ Actori | Sunt prezentati in diagrama sub forma de siluete stilizate si au un nume sub. Reprezinta elementele care interactioneaza direct cu sistemul.
+ Cazuri de utilizare | Forme ovale cu un nume/descriere in centru. Acestea reprezinta functionalitati care vor fi implementate pentru realizarea sistemului
+ Interactiuni | Linii care leaga actorii cu diferitele cazuri de utilizare. Acestea denota o anumita forma de interactiune directa intre actor si acea functionalitate specifica
+ Includeri | Linii etichetate cu "Use" care conecteaza doua cazuri de utilizare si care au o sageata indreptata catre una dintre ele. Aceasta inseamna ca cel fara sageata apeleaza functionalitatea cazului de utilizare cu sageata.
+ Extinderi | Linii etichetate cu "Extends" care conecteaza doua cazuri de utilizare si care au o sageata indreptata catre unul. Acestea inseamna ca cel fara sageata preia toata functionalitatea cazului de utilizare cu sageata si adauga suplimentar functionalitate.
+ Limita sistemului | Aceasta este reprezentata de dreptunghiul mare care contine cazurile de utilizare. Tot ce este in interiorul dreptunghiului este functionalitate care trebuie implementata
+ Descrierea cazurilor de utilizare | Acestea descriu functionalitatea si caracteristicile de baza ale cazului de utilizare
+ Tip | Reprezinta un camp in descrierea cazurilor de utilizare care indica daca interactiunea cu un actor este directa (Primar) sau nu (Secundar), precum si daca este sau nu esential (Esential) pentru a avea un sistem functional
+ Referinta | Un camp in descrierea cazurilor de utilizare care precizeaza care dintre cerintele initiale le indeplineste cazul de utilizare
+ Cazuri de utilizare | Camp care precizeaza ce alte cazuri de utilizare trebuie sa fie executate inainte de cel descris
+
+[Cazuri de utilizare](https://github.com/softsboon/heartbeat_sensor/blob/master/docs/img/use_cases.png)
+
+ Caz de utilizare | Login |
+ ---|---
+ Actori | Administrator, Medic, Pacient 
+ Tip | Primar Esential
+ Descriere | Initiat atunci cand un utilizator incearca o actiune care este restrictionata. Utilizatorului i se solicita sa introduca numele de utilizator si parola pentru a continua
+ Include | -
+ Extinde | -
+ Referinta | necesar pentru 2
+ Cazuri de utilizare | -
+
+ Caz de utilizare | Logout
+ ---|---
+ Actori | Administrator, Medic, Pacient
+ Tip | Primar, Esential
+ Descriere | Utilizatorul va avea optiunea de a se deconecta. Administratorul va avea optiunea de a deconecta un utilizator daca acesta este inactiv pentru o anumita perioada de timp
+
+
+
+...
 #### Diagrame de secvența
 #### Modele de stare
 #### Interfețe cu alte sisteme
