@@ -252,7 +252,7 @@ In tabelul de mai jos sunt prezentate elementele care sunt prezente in diagrama,
  Referinta | Un camp in descrierea cazurilor de utilizare care precizeaza care dintre cerintele initiale le indeplineste cazul de utilizare
  Cazuri de utilizare | Camp care precizeaza ce alte cazuri de utilizare trebuie sa fie executate inainte de cel descris
 
-[Cazuri de utilizare](https://github.com/softsboon/heartbeat_sensor/blob/master/docs/img/use_cases.png)
+[Cazuri de utilizare](https://github.com/softsboon/heartbeat_sensor/blob/master/docs/img/use_cases_sm.png)
 
  Caz de utilizare | Login |
  ---|---
