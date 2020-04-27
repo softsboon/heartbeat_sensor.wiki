@@ -1,8 +1,5 @@
 # **Specificații proiect "Heartbeat Sensor"**
 
-* TOC
-{:toc}
-
 **Colectivul de elaborare:**
 
 Programator șef: **Rădulescu** Marian
@@ -317,5 +314,62 @@ TBD
 
 ## Anexe
 ### Interfața cu utilizatorul
+
+#### Aplicatie Web
+
+<pre>
+--- All Users
+home
+login
+setari (modificare parola...)
+
+--- Admin
+vizualizare utilizatori (filtrare date in pagina)
+adaugare admin
+vizualizare admin
+modificare admin (dezactivare/stergere/chpwd...)
+adaugare medic
+vizualizare medic
+modificare medic (dezactivare/chpwd)
+
+--- Medic
+vizualizare pacienti (cu filtrare)
+adaugare pacient
+vizualizare pacient
+modificare pacient
+vizualizare fisa pacient
+modficare fisa pacient
+vizualizare lista sesiuni de masurare (cu filtrare)
+vizualizare date sesiune
+stergere sesiune (probabil doar marcata ca si stearsa)
+adaugare observatii sesiune
+adaugare alerte pacient
+modificare alerte (?)
+stergere alerte (?)
+
+--- Pacient
+vizualizare date personale
+modificare date personale
+gestionare dispozitive mobile (confirmare/activare/dezactivare)
+vizualizare fisa pacient
+vizualizare lista de sesiuni de masurare
+vizualizare sesiune de masurare (tiparire sesiune/export pdf?)
+</pre>
+
+#### Ecrane Aplicatie Android
+
+<pre>
+Login (username/password/server)
+Setari (bluetooth...)
+vizualizare date personale
+modificare date personale (adresa/telefon...)
+gestionare dispozitive mobile (activare/dezactivare)
+vizualizare fisa pacient
+vizualizare lista de sesiuni de masurare
+vizualizare date in timp real (~= vizualizare sesiune de masurare)
+vizualizare sesiune de masurare
+</pre>
+
 ### Structuri de baze de date si fișiere
+
 ### Tipărirea la imprimantă (rapoarte)
