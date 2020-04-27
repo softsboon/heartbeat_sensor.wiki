@@ -14,9 +14,6 @@ Echipa de dezvoltare:
 2. **Maniu** Ionuț-Cătălin
 
 
-  * TOC 
-{:toc}
-
 # Memoriu tehnic
 
 ## Denumire proiect
