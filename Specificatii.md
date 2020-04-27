@@ -1,5 +1,8 @@
 # **Specificații proiect "Heartbeat Sensor"**
 
+* TOC
+{:toc}
+
 **Colectivul de elaborare:**
 
 Programator șef: **Rădulescu** Marian
@@ -12,6 +15,10 @@ Echipa de dezvoltare:
 
 1. **Szilagyi** Janos-Mark
 2. **Maniu** Ionuț-Cătălin
+
+
+  * TOC 
+{:toc}
 
 # Memoriu tehnic
 
