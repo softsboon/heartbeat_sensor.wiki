@@ -314,58 +314,90 @@ TBD
 
 #### Aplicatie Web
 
-<pre>
 --- All Users
-home
-login
-setari (modificare parola...)
+
+  * home
+
+Pagina de prezentare cu optiune de login
+
+* login
+
+Pagina permite conectarea utilizatorilor.
+Pagina contine doua campuri de date: "Email" si "Parola", si doua butoane "Ok" si "Cancel"
+
+* setari
+
+Pagina permite utilizatorilor configurarea setarilor de cont si schimbarea parolei.
 
 --- Admin
-vizualizare utilizatori (filtrare date in pagina)
-adaugare admin
-vizualizare admin
-modificare admin (dezactivare/stergere/chpwd...)
-adaugare medic
-vizualizare medic
-modificare medic (dezactivare/chpwd)
+
+  * vizualizare utilizatori
+
+In aceasta pagina se va afisa lista utilizatorilor definiti in aplicatie. Lista va fi nefiltrata si va afisa toti utilizatorii.
+Tabelul de prezentare va avea controale pentru a filtra inregistrarile dupa email, status, rol, etc.
+Fiecare inregistrare din lista va avea butoane de actiune: editare, stergere, dezactivare
+
+  * adaugare admin
+
+Permite adaugarea unui nou utilizator de tip administrator. 
+
+  * vizualizare admin
+
+Permite vizualizarea unui utilizator de tip administrator
+
+  * modificare admin
+
+Modificarea unui utilizator de tip administrator: dezactivare, stergere, schimbare parola
+
+  * adaugare medic
+
+Permite adaugarea unui utilizator de tip medic
+
+  * vizualizare medic
+
+Permite vizualizarea unui utilizator de tip medic
+
+  * modificare medic
+
+Modificarea unui utilizator de tip medic: dezactivare, schimbare parola
 
 --- Medic
-vizualizare pacienti (cu filtrare)
-adaugare pacient
-vizualizare pacient
-modificare pacient
-vizualizare fisa pacient
-modficare fisa pacient
-vizualizare lista sesiuni de masurare (cu filtrare)
-vizualizare date sesiune
-stergere sesiune (probabil doar marcata ca si stearsa)
-adaugare observatii sesiune
-adaugare alerte pacient
-modificare alerte (?)
-stergere alerte (?)
+
+  * vizualizare pacienti (cu filtrare)
+  * adaugare pacient
+  * vizualizare pacient
+  * modificare pacient
+  * vizualizare fisa pacient
+  * modficare fisa pacient
+  * vizualizare lista sesiuni de masurare (cu filtrare)
+  * vizualizare date sesiune
+  * stergere sesiune (probabil doar marcata ca si stearsa)
+  * adaugare observatii sesiune
+  * adaugare alerte pacient
+  * modificare alerte (?)
+  * stergere alerte (?)
 
 --- Pacient
-vizualizare date personale
-modificare date personale
-gestionare dispozitive mobile (confirmare/activare/dezactivare)
-vizualizare fisa pacient
-vizualizare lista de sesiuni de masurare
-vizualizare sesiune de masurare (tiparire sesiune/export pdf?)
-</pre>
+
+  * vizualizare date personale
+  * modificare date personale
+  * gestionare dispozitive mobile (confirmare/activare/dezactivare)
+  * vizualizare fisa pacient
+  * vizualizare lista de sesiuni de masurare
+  * vizualizare sesiune de masurare (tiparire sesiune/export pdf?)
+
 
 #### Ecrane Aplicatie Android
 
-<pre>
-Login (username/password/server)
-Setari (bluetooth...)
-vizualizare date personale
-modificare date personale (adresa/telefon...)
-gestionare dispozitive mobile (activare/dezactivare)
-vizualizare fisa pacient
-vizualizare lista de sesiuni de masurare
-vizualizare date in timp real (~= vizualizare sesiune de masurare)
-vizualizare sesiune de masurare
-</pre>
+  * Login (username/password/server)
+  * Setari (bluetooth...)
+  * vizualizare date personale
+  * modificare date personale (adresa/telefon...)
+  * gestionare dispozitive mobile (activare/dezactivare)
+  * vizualizare fisa pacient
+  * vizualizare lista de sesiuni de masurare
+  * vizualizare date in timp real (~= vizualizare sesiune de masurare)
+  * vizualizare sesiune de masurare
 
 ### Structuri de baze de date si fișiere
 
